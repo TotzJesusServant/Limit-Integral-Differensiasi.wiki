@@ -1,4 +1,7 @@
-## Pengertian Limit
+## Pengertian Limit secara sederhana
+Limit adalah menghasilkan output sebuah fungsi, berarti jika anda masukkan suatu ni
+
+## Pengertian Limit Secara Formal
 Dalam matematika, limit adalah konsep yang digunakan untuk mendefinisikan perilaku sebuah fungsi saat variabelnya mendekati suatu titik tertentu. Secara formal, kita bisa mendefinisikan limit sebagai berikut:
 
 Misalkan \( f(x) \) adalah suatu fungsi dari variabel \( x \), dan \( c \) adalah suatu titik dalam domain fungsi tersebut. Kita mengatakan bahwa limit dari \( f(x) \) saat \( x \) mendekati \( c \) adalah \( L \), dilambangkan dengan:
@@ -12,7 +15,7 @@ Secara informal, hal ini berarti bahwa saat nilai \( x \) mendekati \( c \), nil
 Konsep limit sangat penting dalam kalkulus dan banyak bidang matematika lainnya karena membantu kita memahami perilaku fungsi pada titik-titik di mana fungsi tersebut mungkin tidak terdefinisi atau terputus.
 
 ## Analogi paling 
-Meskipun adalah posisi suatu obyek terhadap waktu.
+Meskipun contoh soal manfaat limit differensial ada banyak misalnya pada soal integral garis, tapi adalah soal tentang kecepatan dan posisi suatu obyek terhadap waktu akan digunakan di artikel ini.
  
 ## Dua Jenis keluaran fungsi
 Ya, Anda benar. Limit bisa menghasilkan baik nilai tunggal maupun fungsi. Mari saya jelaskan keduanya:
